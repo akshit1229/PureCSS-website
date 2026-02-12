@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PureCSS — Clean CSS Inspector & Editor for Chrome</title>
+    <meta name="description"
+        content="Point & click any element to copy its clean CSS. No browser defaults, just the code that matters. Live color editing, Tailwind export, and Figma copy.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%236366f1'/><text x='12' y='16' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='13' fill='white'>{ }</text><circle cx='12' cy='10.5' r='1' fill='%23fbbf24'/></svg>">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                    <rect width="24" height="24" rx="6" fill="url(#navGrad)" />
+                    <text x="12" y="16" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="13"
+                        fill="white">{ }</text>
+                    <circle cx="12" cy="10.5" r="1" fill="#fbbf24" />
+                    <defs>
+                        <linearGradient id="navGrad" x1="0" y1="0" x2="24" y2="24">
+                            <stop stop-color="#6366f1" />
+                            <stop offset="1" stop-color="#8b5cf6" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                PureCSS
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#CHROME_STORE_LINK" class="btn-nav">Install Free</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">✨ Chrome Extension — Free to use</div>
+            <h1>Stop copying <span class="gradient-text">350 lines</span> of useless CSS</h1>
+            <p class="hero-sub">PureCSS filters out browser defaults and gives you only the code that matters. Usually
+                just 5–15 clean lines instead of 350.</p>
+            <div class="hero-cta">
+                <a href="#CHROME_STORE_LINK" class="btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2" />
+                        <circle cx="12" cy="12" r="4" fill="white" />
+                    </svg>
+                    Add to Chrome — Free
+                </a>
+                <a href="#features" class="btn-secondary">See how it works ↓</a>
+            </div>
+
+            <!-- Code Preview -->
+            <div class="code-preview">
+                <div class="code-header">
+                    <span class="code-dot red"></span>
+                    <span class="code-dot yellow"></span>
+                    <span class="code-dot green"></span>
+                    <span class="code-title">Clean CSS — .hero-button</span>
+                </div>
+                <div class="code-body">
+                    <span class="selector">.hero-button</span> <span class="punct">{</span><br>
+                    &nbsp;&nbsp;<span class="comment">/* Typography */</span><br>
+                    &nbsp;&nbsp;<span class="prop">font-family</span><span class="punct">:</span> <span
+                        class="val">Inter, sans-serif</span><span class="punct">;</span><br>
+                    &nbsp;&nbsp;<span class="prop">font-size</span><span class="punct">:</span> <span
+                        class="val">16px</span><span class="punct">;</span><br>
+                    &nbsp;&nbsp;<span class="prop">font-weight</span><span class="punct">:</span> <span
+                        class="val">600</span><span class="punct">;</span><br>
+                    &nbsp;&nbsp;<span class="prop">color</span><span class="punct">:</span> <span
+                        class="val">#ffffff</span><span class="punct">;</span><br><br>
+                    &nbsp;&nbsp;<span class="comment">/* Visual */</span><br>
+                    &nbsp;&nbsp;<span class="prop">background</span><span class="punct">:</span> <span
+                        class="val">#6366f1</span><span class="punct">;</span><br>
+                    &nbsp;&nbsp;<span class="prop">border-radius</span><span class="punct">:</span> <span
+                        class="val">8px</span><span class="punct">;</span><br>
+                    &nbsp;&nbsp;<span class="prop">padding</span><span class="punct">:</span> <span class="val">12px
+                        24px</span><span class="punct">;</span><br>
+                    &nbsp;&nbsp;<span class="prop">box-shadow</span><span class="punct">:</span> <span class="val">0 4px
+                        12px rgba(99,102,241,0.3)</span><span class="punct">;</span><br>
+                    <span class="punct">}</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works">
+        <div class="container text-center">
+            <p class="section-label">How It Works</p>
+            <h2 class="section-title">Three clicks. That's it.</h2>
+            <p class="section-desc mx-auto">No setup, no config files. Install the extension and start inspecting.</p>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h3>Inspect</h3>
+                    <p>Click the PureCSS icon and hit Inspect. Hover over any element on any website.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h3>Clean</h3>
+                    <p>Our algorithm strips ~300 browser defaults, leaving only the CSS that was actually styled.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h3>Copy</h3>
+                    <p>One click to copy clean CSS, Tailwind classes, or Figma-ready properties.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+        <div class="container text-center">
+            <p class="section-label">Features</p>
+            <h2 class="section-title">Everything you need, nothing you don't</h2>
+            <p class="section-desc mx-auto">Built for designers and front-end developers who want clean code, fast.</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Point & Click Inspector</h3>
+                    <p>Beautiful overlay highlights elements on hover. Click to capture — no more digging through
+                        DevTools panels.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>"Clean Code" Algorithm</h3>
+                    <p>Compares computed styles against browser defaults in a fresh iframe. Filters out ~300 useless
+                        properties, keeps only what matters.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Live Color Editing</h3>
+                    <p>Click any color in the CSS panel to change it in real-time. Perfect for testing palette swaps
+                        before committing.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📦</div>
+                    <h3>Box Model Visualizer</h3>
+                    <p>See margin, padding, and border values in a clean visual — just like DevTools, but prettier.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>One-Click Tailwind <span class="feature-badge">PRO</span></h3>
+                    <p>Converts CSS to Tailwind utility classes with smart shorthand detection. No more manual
+                        translation.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Copy to Figma <span class="feature-badge">PRO</span></h3>
+                    <p>Exports fill, font, corner radius, stroke, shadow — in Figma's language. Paste directly into your
+                        design tool.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+        <div class="container text-center">
+            <p class="section-label">Pricing</p>
+            <h2 class="section-title">Start free. Go Pro when you're ready.</h2>
+            <p class="section-desc mx-auto">The free tier is genuinely useful. Pro unlocks the power features.</p>
+
+            <div class="pricing-grid">
+                <!-- Monthly -->
+                <div class="price-card">
+                    <div class="price-name">Monthly</div>
+                    <div class="price-amount"><span class="currency">$</span>5</div>
+                    <div class="price-period">per month</div>
+                    <ul class="price-features">
+                        <li>One-Click Tailwind export</li>
+                        <li>Copy to Figma properties</li>
+                        <li>Unlimited saved collections</li>
+                        <li>Priority updates & support</li>
+                    </ul>
+                    <a href="#LEMONSQUEEZY_MONTHLY_LINK" class="btn-price outline">Get Monthly</a>
+                </div>
+
+                <!-- Yearly -->
+                <div class="price-card featured">
+                    <div class="price-name">Yearly</div>
+                    <div class="price-amount"><span class="currency">$</span>49</div>
+                    <div class="price-period">per year</div>
+                    <div class="price-save">Save ~18%</div>
+                    <ul class="price-features">
+                        <li>Everything in Monthly</li>
+                        <li>2 months free</li>
+                        <li>Locked-in price forever</li>
+                        <li>Priority updates & support</li>
+                    </ul>
+                    <a href="#LEMONSQUEEZY_YEARLY_LINK" class="btn-price primary">Get Yearly — Best Value</a>
+                </div>
+            </div>
+
+            <p style="margin-top:24px; color:var(--text-muted); font-size:13px;">
+                7-day money-back guarantee · Cancel anytime ·
+                <a href="refund.html">Refund Policy</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container text-center">
+            <p class="section-label">FAQ</p>
+            <h2 class="section-title">Frequently asked questions</h2>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-q">Is PureCSS really free?<span class="arrow">▾</span></button>
+                    <div class="faq-a">
+                        <p>Yes! The core features — point & click inspection, clean CSS extraction, live color editing,
+                            and box model — are completely free, forever. Pro adds Tailwind export, Figma copy, and
+                            unlimited collections.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">What makes PureCSS different from Chrome DevTools?<span
+                            class="arrow">▾</span></button>
+                    <div class="faq-a">
+                        <p>DevTools shows all 350+ computed CSS properties, including useless browser defaults. PureCSS
+                            filters those out and shows only the 5–15 properties that were actually styled — the code
+                            you'd actually want to copy.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">How does the license key work?<span class="arrow">▾</span></button>
+                    <div class="faq-a">
+                        <p>When you purchase Pro, you'll receive a license key via email. Paste it into the extension's
+                            Settings tab to unlock Pro features. Your key syncs across Chrome browsers via your Google
+                            account.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Can I get a refund?<span class="arrow">▾</span></button>
+                    <div class="faq-a">
+                        <p>Absolutely. We offer a 7-day no-questions-asked refund policy. Just email us at
+                            purecss.extension@gmail.com within 7 days of purchase. See our <a href="refund.html">Refund
+                                Policy</a> for details.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">Does PureCSS collect my data?<span class="arrow">▾</span></button>
+                    <div class="faq-a">
+                        <p>No. PureCSS stores everything locally on your device. We don't track your browsing, collect
+                            analytics, or share any data. The only external request is license key validation (Pro users
+                            only). See our <a href="privacy.html">Privacy Policy</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#CHROME_STORE_LINK">Chrome Web Store</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="refund.html">Refund Policy</a>
+                <a href="mailto:purecss.extension@gmail.com">Contact</a>
+            </div>
+            <p class="footer-copy">© 2026 PureCSS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- FAQ Toggle Script -->
+    <script>
+        document.querySelectorAll('.faq-q').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.closest('.faq-item');
+                item.classList.toggle('open');
+            });
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — PureCSS</title>
+    <meta name="description" content="PureCSS privacy policy. Learn how we handle your data.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%236366f1'/><text x='12' y='16' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='13' fill='white'>{ }</text><circle cx='12' cy='10.5' r='1' fill='%23fbbf24'/></svg>">
+    <style>
+        .policy {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 140px 24px 80px;
+        }
+
+        .policy h1 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .policy .updated {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 40px;
+        }
+
+        .policy h2 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-top: 40px;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+
+        .policy p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            line-height: 1.7;
+        }
+
+        .policy ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+
+        .policy li {
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .policy strong {
+            color: var(--text-primary);
+        }
+
+        .policy a {
+            color: var(--accent-light);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                    <rect width="24" height="24" rx="6" fill="url(#navGrad)" />
+                    <text x="12" y="16" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="13"
+                        fill="white">{ }</text>
+                    <circle cx="12" cy="10.5" r="1" fill="#fbbf24" />
+                    <defs>
+                        <linearGradient id="navGrad" x1="0" y1="0" x2="24" y2="24">
+                            <stop stop-color="#6366f1" />
+                            <stop offset="1" stop-color="#8b5cf6" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                PureCSS
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">← Back to Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="policy">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: February 2026</p>
+
+        <h2>Overview</h2>
+        <p>PureCSS ("the extension", "we", "our") is a Chrome browser extension developed by PureCSS. This policy
+            explains how we handle your data. In short: <strong>we don't collect any personal data</strong>.</p>
+
+        <h2>Data We Store</h2>
+        <p>PureCSS stores the following data <strong>locally on your device only</strong>:</p>
+        <ul>
+            <li><strong>Saved CSS Collections:</strong> CSS styles you explicitly choose to save. Stored in Chrome's
+                local storage on your computer.</li>
+            <li><strong>License Key:</strong> If you purchase PureCSS Pro, your license key is stored in Chrome's synced
+                storage to enable Pro features across your devices.</li>
+            <li><strong>Preferences:</strong> Your settings (e.g., default copy format). Stored locally.</li>
+        </ul>
+
+        <h2>Data We Do NOT Collect</h2>
+        <ul>
+            <li>We do <strong>not</strong> collect any personal information (name, email, address).</li>
+            <li>We do <strong>not</strong> track your browsing history or the websites you visit.</li>
+            <li>We do <strong>not</strong> collect any analytics or usage telemetry.</li>
+            <li>We do <strong>not</strong> sell, share, or transfer any data to third parties.</li>
+            <li>We do <strong>not</strong> use cookies or tracking pixels.</li>
+        </ul>
+
+        <h2>External Services</h2>
+        <p>PureCSS makes <strong>one</strong> optional external request:</p>
+        <ul>
+            <li><strong>License Validation (Pro users only):</strong> When you enter a license key, the extension sends
+                a single request to our payment provider's API to verify your purchase. The only data sent is your
+                license key string. This request is made at most once per 24 hours. No personal information is
+                transmitted.</li>
+        </ul>
+
+        <h2>Permissions Explained</h2>
+        <ul>
+            <li><strong>activeTab:</strong> Required to inspect CSS of elements on the currently active page. Only
+                activates when you click the extension icon — never runs in the background.</li>
+            <li><strong>storage:</strong> Required to save your collections and preferences locally on your device.</li>
+            <li><strong>scripting:</strong> Required to inject the CSS inspector overlay into web pages when you click
+                Inspect.</li>
+            <li><strong>alarms:</strong> Used for periodic license key re-validation (Pro users only, every 24 hours).
+            </li>
+        </ul>
+
+        <h2>Data Deletion</h2>
+        <p>You can delete all stored data at any time by:</p>
+        <ul>
+            <li>Clicking "Clear All" in the Collections panel within the extension</li>
+            <li>Uninstalling the extension (Chrome automatically deletes all associated data)</li>
+        </ul>
+
+        <h2>Children's Privacy</h2>
+        <p>PureCSS is not directed at children under 13. We do not knowingly collect data from children.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Changes will be reflected in the "Last updated" date
+            above.</p>
+
+        <h2>Contact</h2>
+        <p>If you have questions about this privacy policy, please contact us at: <a
+                href="mailto:purecss.extension@gmail.com">purecss.extension@gmail.com</a></p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="refund.html">Refund Policy</a>
+                <a href="mailto:purecss.extension@gmail.com">Contact</a>
+            </div>
+            <p class="footer-copy">© 2026 PureCSS. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
